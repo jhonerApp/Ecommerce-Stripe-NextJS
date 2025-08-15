@@ -14,7 +14,6 @@
     <img src="https://img.shields.io/badge/-Zustand-000?style=for-the-badge" alt="Zustand" />
   </div>
   <h3 align="center">Build a Modern Ecommerce Platform</h3>
-
   <br />
 </div>
 
@@ -62,5 +61,5 @@ In this video tutorial, you'll learn how to build a fully functional ecommerce p
 Run the following commands in your terminal:
 
 ```bash
-git clone https://github.com/jhonerApp/Ecommerce-Stripe-NextJS.git
+git clone https://github.com/jhonerApp/ecommerce-nextstripe.git
 cd your-ecommerce-repo
