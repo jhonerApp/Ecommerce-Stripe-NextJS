@@ -62,5 +62,5 @@ In this video tutorial, you'll learn how to build a fully functional ecommerce p
 Run the following commands in your terminal:
 
 ```bash
-git clone https://github.com/yourusername/your-ecommerce-repo.git
+git clone https://github.com/jhonerApp/Ecommerce-Stripe-NextJS.git
 cd your-ecommerce-repo
