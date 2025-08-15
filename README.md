@@ -63,3 +63,9 @@ Run the following commands in your terminal:
 ```bash
 git clone https://github.com/jhonerApp/ecommerce-nextstripe.git
 cd your-ecommerce-repo
+ ```
+### 🚀 Live Demo
+
+Access the deployed application here:  
+👉 [Click here to view the live site](https://ecommerce-nextstripe.vercel.app/)
+
